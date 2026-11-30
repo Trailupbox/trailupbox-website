@@ -24,6 +24,133 @@
 
 const ARTICLES = [
   {
+    slug: "valak-real-demon-behind-the-nun-ars-goetia",
+    title: "Valak: The Real Demon Behind The Nun — Hollywood Changed Almost Everything",
+    category: "News",
+    date: "2026-11-30",
+    excerpt:
+      "The real Valak is not a nun at all. In the Ars Goetia, entry 62 is a winged child riding a two-headed dragon — a President of Hell who answers questions. Here is what Hollywood rebuilt, and why.",
+    image: "assets/myth_thumb_upload.jpg",
+    youtubeId: "rItlYkzRC8c",
+    tags: ["valak real demon", "valak ars goetia", "the nun true story", "conjuring valak explained", "valak president of hell", "myth box", "demon valak history", "valac goetia"],
+    faq: [
+      { q: null,
+        a: "**What does the real Valak look like?** In the Ars Goetia, Valak (entry 62) is described as a small boy with angel's wings, riding a two-headed dragon — not a nun." },
+      { q: null,
+        a: "**What is Valak's rank in the Ars Goetia?** President of Hell — a ruler of legions, listed among the catalogue's seventy-two demons alongside kings, dukes and princes." },
+      { q: null,
+        a: "**What powers does the original Valak have?** He reveals hidden treasures and shows where serpents hide. The old magicians summoned him for knowledge and gold — he answers questions and trades in secrets." },
+      { q: null,
+        a: "**How much did The Nun (2018) earn?** Over $365 million, making it the most successful Conjuring film of its time. Valak first appeared in The Conjuring 2 in 2016." },
+      { q: null,
+        a: "**Why did the films make Valak a nun?** Because a demon inside the holiest figure in a believer's world frightens more than any fantasy creature — James Wan took the spectral entity Lorraine Warren described haunting her home and gave that shadow a habit." }
+    ],
+    body: [
+      "She is the face that haunts the Conjuring universe — the nun, the yellow eyes, the silence before the scream. But here is the truth nobody tells you: **the real Valak is not a nun at all.** He is not even a \"he\" that you would recognise. In the oldest demon book in the world, Valak looks nothing like the films — and tonight, we open that book.",
+      "## The Demon Hollywood Built",
+      "Valak first appeared in **The Conjuring 2, in 2016** — a shadow in a painting, a name on a bookshelf. Then, in 2018, **The Nun** gave her a face: Bonnie Aarons, pale as a corpse, eyes like a dead fire. That single film earned **over $365 million** — the most successful Conjuring film of its time. A demon had become a superstar.",
+      "But walk into the old books, and she vanishes.",
+      "## What the Ars Goetia Actually Says",
+      "The book is called the **Ars Goetia**, written in the sixteen hundreds — a catalogue of seventy-two demons: kings, dukes, princes, and Presidents of Hell. Valak is in there, at **entry number sixty-two**. His rank? **President** — a ruler of legions.",
+      "And his description will stop your breath. Not a nun. Not a woman. Not a shadow in a habit. **A small boy. A child with angel's wings, riding a dragon with two heads.** That is Valak. That has always been Valak.",
+      "His power was never the jump scare. Ask him, and he reveals hidden treasures. Ask him, and he shows you where the serpents hide. The old magicians did not fear him the way you do — they summoned him, for knowledge, for gold.",
+      "## Why Hollywood Turned Him Into a Nun",
+      "Because James Wan understood something the old books never tried. A boy on a dragon belongs in a fantasy. But a nun belongs in your faith. Take the holiest figure in a believer's world — and put a demon inside her. That is not makeup. That is blasphemy as a weapon.",
+      "Lorraine Warren herself described a spectral entity haunting her home. Wan took that shadow and gave it a habit. The fear you feel is not of the face — it is of what the face has stolen.",
+      "## The Librarian They Turned Into an Executioner",
+      "Here is the detail that changes everything. In the oldest telling, Valak does not hunt souls. He does not crawl out of paintings. **He answers questions. He trades in secrets.** The films took a librarian of Hell — and turned him into its executioner.",
+      "Even the name on screen is a trick of light. In The Conjuring 2, the name hides everywhere: on books, on blocks, on the Warrens' own kitchen wall. Ed and Lorraine defeat her by speaking her name — because in the old magic, knowing a demon's true name is holding its leash. The films kept that one true thing. Everything else, they invented. Brilliantly.",
+      "So the next time she appears behind a hero — in a corridor, in the dark, in total silence — remember what is really standing there. Not a nun. Never a nun. A winged child of the old world, riding a two-headed dragon, wearing a stolen face — because the stolen face scares you more. Hollywood did not find Valak in the darkness. Hollywood built her out of yours.",
+      "## Watch the Full Story on Myth Box",
+      "The complete journey from the Ars Goetia to the Conjuring universe — every contrast between the real Valak and the one on screen — is told in the full Myth Box video on the Trailupbox YouTube channel. Watch it tonight. Sleep well."
+    ]
+  },
+  {
+    slug: "the-last-of-us-season-3-filming-stopped-final-season",
+    title: "The Last of Us Season 3 — Filming Has Stopped, the Creator Left, and It's the Final Season",
+    category: "News",
+    date: "2026-11-30",
+    excerpt:
+      "The Last of Us Season 3 shut down production on November 18 and resumes January 17. Gabriel Luna says filming \"probably won't end until March\" — here is every date, departure and quote that matters.",
+    image: "assets/demand_thumb_AI.jpg",
+    youtubeId: "xEr4XiLXUPc",
+    tags: ["the last of us season 3", "last of us season 3 filming", "last of us season 3 release date", "gabriel luna last of us", "neil druckmann leaves last of us", "last of us final season", "demand box", "kaitlyn dever abby"],
+    faq: [
+      { q: null,
+        a: "**Why did The Last of Us Season 3 stop filming?** Production paused on November 18 for scheduling reasons — a World Cup window is swallowing the calendar. It is not a scandal, and filming resumes on January 17." },
+      { q: null,
+        a: "**When does The Last of Us Season 3 finish filming?** The official listings say February, but Gabriel Luna — who plays Tommy — said this month: \"We probably won't end until March.\" Filming began on March 2 in Vancouver." },
+      { q: null,
+        a: "**Is Season 3 the final season of The Last of Us?** That is the plan inside HBO. Chief Casey Bloys has said it openly and Craig Mazin is building season three as the final chapter, though HBO has not officially stamped the word \"final\" on it yet." },
+      { q: null,
+        a: "**Why did Neil Druckmann leave The Last of Us?** Druckmann, the game's creator and the show's co-architect, left in July 2025. Craig Mazin now carries the ending alone as sole showrunner." },
+      { q: null,
+        a: "**When will The Last of Us Season 3 release?** HBO says 2027, and Gabriel Luna points to late 2027. With filming ending around February or March and enormous post-production, late 2027 is the honest window." },
+      { q: null,
+        a: "**Who plays Abby in Season 3?** Kaitlyn Dever leads the season as Abby. Danny Ramirez is out, with Jorge Lendeborg Jr. stepping in as Manny; Patrick Wilson, Peter Sarsgaard and Laura Bailey — the Abby of the games — also join." }
+    ],
+    body: [
+      "The cameras have stopped on **The Last of Us**. Not for a holiday. Not for a rewrite celebration. **Season three has shut down production** — and when it comes back, it comes back to end. This is the full truth of where season three stands: every date, every departure, every quote that matters.",
+      "## The Stop Itself",
+      "Filming began on **March 2, in Vancouver**, under the working title on the call sheets: *Calm Current*. Nine months of shooting were planned. Then, on **November 18, the set went dark**. Production is paused until **January 17**.",
+      "The reason is scheduling, not scandal — a World Cup window is swallowing the calendar. So no, the show is not in trouble. But the finish line just moved. A long way.",
+      "## \"We Probably Won't End Until March\"",
+      "Listen to the man playing Tommy. **Gabriel Luna** said it plainly this month: *\"We probably won't end until March.\"* March — a full year of filming, start to finish. The official listings say February. Luna says March. Believe the man on the set.",
+      "His other words should chill every fan: *\"It is an end-of-an-era type thing.\"* And: *\"The last of us remain.\"*",
+      "## The Final Season — and the Creator Who Left",
+      "Because this is the final season. HBO's chief, **Casey Bloys**, has said it openly, and **Craig Mazin** is building season three as the final chapter. HBO has not stamped the word \"final\" on a poster yet — but inside the building, that is the plan. One more season. Abby's season. Then goodbye.",
+      "And the man who created this world is already gone. **Neil Druckmann left in July 2025** — the game's creator, the show's co-architect. Craig Mazin now carries this ending alone. That is the biggest change nobody is talking about: the story that broke a million hearts will be finished by one man's hand.",
+      "## The Cast Has Shifted Too",
+      "**Kaitlyn Dever** leads the season as Abby — this is part two of the game, her half of the story. **Danny Ramirez is out**; scheduling took him. **Jorge Lendeborg Jr.** steps in as Manny. And watch the new names joining the family: **Patrick Wilson. Peter Sarsgaard.** And **Laura Bailey** — the Abby of the games herself. The old world is blessing the new one.",
+      "## So When Do You Actually See It?",
+      "Here is the honest math — no invented dates. Filming ends around February or March. Post-production on this show is enormous. HBO says **2027**; Luna points to **late 2027**. That is your window: late twenty twenty-seven.",
+      "The cameras have stopped — but only so the ending can be built properly. One season left. One story left to finish. And when those cameras roll again in January, they roll toward goodbye.",
+      "## Watch the Full Breakdown on Demand Box",
+      "Every date, every departure and every quote on season three — the pause, the final-season plan and the late-2027 window — is broken down in the full Demand Box video on the Trailupbox YouTube channel."
+    ]
+  },
+  {
+    slug: "what-if-steve-rogers-keeps-mjolnir-avengers-doomsday",
+    title: "What If Steve Rogers Keeps Mjolnir in Avengers: Doomsday?",
+    category: "News",
+    date: "2026-11-30",
+    excerpt:
+      "A new Doomsday spot shows Steve Rogers at the von Doom family tomb — and Mjolnir flies into his hand. What if he never gives the hammer back? We run the war against Doom, beat by beat.",
+    image: "assets/whatif_thumb_AI.jpg",
+    youtubeId: "DBtB589AYOM",
+    tags: ["steve rogers mjolnir doomsday", "avengers doomsday spot", "captain america mjolnir", "steve rogers vs doom", "what if box", "avengers doomsday steve rogers", "malachi von doom tomb", "mjolnir worthy"],
+    faq: [
+      { q: null,
+        a: "**What happens in the new Avengers: Doomsday spot?** Steve Rogers kneels at the von Doom family tomb in Latveria, where the name Malachi von Doom — Doom's dead son — is carved. Mjolnir flies into Steve's hand, and he leaves the ground." },
+      { q: null,
+        a: "**What does Peggy say in the spot?** When Steve's son asks if he can fly, turn into fire or shoot lasers, Steve says he can't do any of that — and Peggy answers: \"He does what needs to be done.\"" },
+      { q: null,
+        a: "**What powers would Steve Rogers have if he kept Mjolnir?** True flight at storm speed, lightning, and strength that once held back Thanos — combined with his shield: god-power with a soldier's discipline." },
+      { q: null,
+        a: "**Could Steve Rogers with Mjolnir beat Doctor Doom?** He could match Doom's sky, break his armies and buy the world time — but Doom has studied and robbed gods before, and his greatest weapon is patience. The hammer alone was never going to win this war." },
+      { q: null,
+        a: "**Can Doom steal Mjolnir from Steve?** Mjolnir cannot be stolen from worthy hands — it can only be surrendered, or outlived. That is why Doom would chase the man holding it, not the hammer." }
+    ],
+    body: [
+      "Steve Rogers just flew. Not in a memory. Not in a trailer for the past. A **new Doomsday spot** dropped this week: Steve kneels at the tomb of Doom's own family, holds out his hand — and **Mjolnir answers**. Then Captain America leaves the ground. So tonight, we ask the forbidden question: **what if he never gives the hammer back?** What if Steve Rogers keeps Mjolnir — against Doom?",
+      "## The Moment Itself Is Real",
+      "The spot shows Steve at the **von Doom tomb in Latveria**. A name is carved there: **Malachi von Doom** — Doom's dead son. Steve is not there to fight. His own son asks him the question first: *\"Can you fly? Turn into fire? Shoot lasers?\"* Steve smiles: *\"No. I can't do any of that.\"* And Peggy answers for him: *\"He does what needs to be done.\"*",
+      "Then the hammer flies into his hand. And so does he.",
+      "## The War Version of That Scene",
+      "Steve with Mjolnir is not Steve plus a weapon — the hammer rewrites what his body can do. **Flight**, true flight, at storm speed. **Lightning** — the full fury of Asgard's sky. Strength that once held back Thanos himself. And a shield in the other hand: attack and defence, god-power and a soldier's discipline. We saw ninety seconds of it against Thanos. Doom gets the full film of it.",
+      "## But Doom Is Not Thanos",
+      "Here is where the fantasy must slow down. **Doom is not Thanos.** Thanos was a fist. Doom is a mind wrapped in sorcery and science. He has studied gods. He has robbed gods. In the old stories, he stole the Beyonder's power — he has worn the cosmos like a coat. A hammer is a weapon. Doom collects weapons.",
+      "So the real question is not Steve's power. It is Steve's **worthiness** — that is the hammer's true lock. Mjolnir cannot be stolen from worthy hands; it can only be surrendered, or outlived. Doom's magic broke Magneto's pull in that same spot — the mask moved, the man inside it did not fall. But lightning is not magnetism, and Steve is not Magneto.",
+      "## The Price Tag on the Hammer",
+      "Picture the tomb again. Now picture the battlefield: Steve descends through Doom's sky, shield first, hammer high. Every Doombot that rises, falls burning. Every spell meets a storm that answers back. For the first time, Doom faces a god who fights like a soldier — and thinks like a general.",
+      "And yet. Doom's greatest weapon was never power. It is patience. The trap inside the trap. He let Steve come to the tomb for a reason — a grieving father, a carved name, a watching sky. If Steve keeps the hammer, Doom will not chase it. He will chase the man holding it: **James. Peggy. The quiet life Steve chose.** That is the price tag on Mjolnir's power.",
+      "So, the verdict of this what-if? Steve with the hammer can match Doom's sky. He can break Doom's armies. He can buy the world time. But the hammer was never going to win this war. *\"He does what needs to be done\"* — that line is not about power. It never was. It is about the moment Steve puts the hammer down, and picks up whatever Doom fears most: **himself.**",
+      "Tomorrow, the world sees the new sneak peek. Watch Steve's hand. Watch what it reaches for.",
+      "## Watch the Full What If on Trailupbox",
+      "The complete breakdown — the tomb spot, the powers ladder, Doom's counter and the final verdict — plays out in the full What If Box video on the Trailupbox YouTube channel. Watch it there and decide whose side the hammer is really on."
+    ]
+  },
+  {
     slug: "hunger-games-sunrise-on-the-reaping-box-office-thanksgiving-record",
     title: "Hunger Games: Sunrise on the Reaping Box Office — the Record Monday and the $90M Comedy That Beat Disney",
     category: "News",
@@ -1014,6 +1141,24 @@ const ARTICLES = [
    "id" is the YouTube video ID (thumbnail source).
    ------------------------------------------------------------ */
 const VIDEOS = [
+  {
+    title: "Valak: The Real Demon Behind The Nun — Hollywood Changed Almost Everything | Myth Box",
+    series: "Myth Box",
+    id: "rItlYkzRC8c",
+    url: "https://youtu.be/rItlYkzRC8c"
+  },
+  {
+    title: "The Last of Us Season 3 — Filming Has STOPPED, the Creator Left, Is This the End?",
+    series: "Demand Box",
+    id: "xEr4XiLXUPc",
+    url: "https://youtu.be/xEr4XiLXUPc"
+  },
+  {
+    title: "What If Steve Rogers Keeps Mjolnir in Avengers: Doomsday?",
+    series: "What If Box",
+    id: "DBtB589AYOM",
+    url: "https://youtu.be/DBtB589AYOM"
+  },
   {
     title: "Hunger Games Box Office CONFIRMED — Small Comedy Beats Disney's Giant Cartoon | Blockbuster Box",
     series: "Blockbuster Box",
