@@ -24,6 +24,48 @@
 
 const ARTICLES = [
   {
+    slug: "best-christmas-movies-hidden-gems-klaus-binge-box",
+    title: "10 Christmas Movies to Watch This Year — and the Hidden Gem Almost Nobody Has Opened",
+    category: "News",
+    date: "2026-11-30",
+    excerpt:
+      "Almost half of all Christmas viewing went to just four movies. Here are the three the whole world is watching — plus seven treasures it walked straight past, ending with Klaus, the highest-rated Christmas film on TMDB.",
+    image: "assets/binge_thumb_upload.jpg",
+    youtubeId: "BDksj5wX7zI",
+    tags: ["christmas movies to watch", "best christmas movies on netflix", "klaus netflix", "hidden christmas movies", "christmas movies 2026", "binge box", "christmas movie list", "underrated christmas films"],
+    faq: [
+      { q: "What is the highest-rated Christmas movie on TMDB?",
+        a: "Klaus (2019), rated 8.2 on TMDB — higher than every classic. It is Netflix's first Oscar-nominated animated film, and it tops this list." },
+      { q: "Which Christmas movie is number one in the world right now?",
+        a: "Guarding Stars on Netflix, with 27.6 million views in its debut week — more than the next two titles combined." },
+      { q: "What is the newest Christmas movie on this list?",
+        a: "Holiday Ever After, which premiered last night and streams from today on Hallmark Plus, Disney Plus and Hulu — the first Hallmark movie ever filmed inside Walt Disney World." },
+      { q: "Which Christmas movies on this list are best for grown-ups?",
+        a: "The Ref (1994) on Prime Video — a sharp comedy where a burglar ends up saving a fighting couple's marriage on Christmas Eve." },
+      { q: "Where can I watch Robin Robin?",
+        a: "On Netflix. It is a 32-minute stop-motion film from Aardman about a little robin raised by mice." }
+    ],
+    body: [
+      "Almost half of all Christmas viewing this year went to just **four movies**. The same four. Again. But hiding right beside them is the greatest Christmas film of the streaming age — and almost nobody has pressed play on it. Here is the full countdown: first, the three the whole world is watching, then seven treasures the world walked straight past.",
+      "## The Ones Everyone Knows",
+      "**#10 — The Christmas Chronicles (Netflix).** Kurt Russell is the coolest Santa ever put on screen, and the film just crashed back into America's daily Top Ten. Two kids, one crashed sleigh, one unforgettable night. If your family has somehow never seen it, tonight is the night to fix that.",
+      "**#9 — Robin Robin (Netflix).** Thirty-two minutes of pure stop-motion gold. A little robin, raised by mice, who only wants to prove she belongs. Aardman made it — every frame is handmade love. Short, perfect, impossible to forget.",
+      "**#8 — The Ref (Prime Video, 1994).** This one is for the grown-ups. A burglar takes a fighting couple hostage on Christmas Eve — and ends up saving their marriage instead. Denis Leary at his absolute sharpest. The Christmas movie nobody recommends. Until now.",
+      "## The Treasures the World Walked Past",
+      "**#7 — Jingle Jangle (Netflix).** A stolen invention, a broken toymaker, one brave granddaughter. A full musical fantasy bursting with colour. It released in 2020 — and the world forgot it. The world was wrong.",
+      "**#6 — A Boy Called Christmas (Netflix).** Before Santa was Santa, he was just a boy named Nikolas. With Maggie Smith, Kristen Wiig and Jim Broadbent, this is an origin story with a real beating heart. Families find this one by accident — then they keep it forever.",
+      "**#5 — All for Christmas (Netflix).** Right now, it sits at number three in America — the freshest hit on this entire list. Romance, snow, and a town that refuses to give up. The world found this one fast. It earned it.",
+      "**#4 — That Christmas (Netflix).** Richard Curtis wrote it — the man behind Love Actually — and Brian Cox is the voice of Santa himself. Three small stories, one stormy Christmas Eve. It got buried under louder titles in 2024. Dig it out: it is Curtis at his warmest.",
+      "**#3 — Holiday Ever After (Hallmark Plus, Disney Plus, Hulu).** It premiered last night and streams from today — the first Hallmark movie ever filmed inside Walt Disney World. Lacey Chabert makes a wish, and the park answers. Brand new, barely covered, genuinely magical.",
+      "## The World's Number One — and the Treasure at the Top",
+      "**#2 — Guarding Stars (Netflix).** This is the world's number one Christmas film right now: **27.6 million views in its debut week** — more than the next two titles combined. Leighton Meester and Jared Padalecki, one guarded heart, melting. The whole planet is watching it. Now you know why.",
+      "**#1 — Klaus (Netflix, 2019).** And now, the treasure. Netflix's first Oscar-nominated animated film: a selfish postman, a reclusive toymaker, one small act of kindness. On TMDB, it is the highest-rated Christmas film there is — **8.2, higher than every classic you can name**. Almost no one watched it. Almost everyone who does, cries. That is not a review. That is a warning.",
+      "So here is your Christmas, sorted: three films the world is watching, seven it should be. Start with Klaus tonight — then come back and tell us we were wrong.",
+      "## Watch the Full Countdown on Binge Box",
+      "Every title on this list — the hits, the hidden gems and the number one treasure — is counted down in the full Binge Box video on the Trailupbox YouTube channel. Watch it there, then build your Christmas watchlist."
+    ]
+  },
+  {
     slug: "valak-real-demon-behind-the-nun-ars-goetia",
     title: "Valak: The Real Demon Behind The Nun — Hollywood Changed Almost Everything",
     category: "News",
@@ -1141,6 +1183,12 @@ const ARTICLES = [
    "id" is the YouTube video ID (thumbnail source).
    ------------------------------------------------------------ */
 const VIDEOS = [
+  {
+    title: "7 Christmas Movies Almost Nobody Has Seen (But Everyone Should) | Binge Box",
+    series: "Binge Box",
+    id: "BDksj5wX7zI",
+    url: "https://youtu.be/BDksj5wX7zI"
+  },
   {
     title: "Valak: The Real Demon Behind The Nun — Hollywood Changed Almost Everything | Myth Box",
     series: "Myth Box",
