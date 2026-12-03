@@ -696,6 +696,11 @@
         'allowfullscreen></iframe></div>'
       : "";
 
+    var downloadBtn = a.downloadUrl
+      ? '<p class="download-row"><a class="btn btn-accent" href="' + esc(a.downloadUrl) +
+        '" target="_blank" rel="noopener">&#11015; Download</a></p>'
+      : "";
+
     var tags = (a.tags || []).map(function (t) {
       return '<span class="tag">' + esc(t) + '</span>';
     }).join("");
@@ -727,6 +732,7 @@
       '<p class="lede">' + esc(a.excerpt) + '</p>' +
       heroImg +
       video +
+      downloadBtn +
       '<div class="article-body">' + body + '</div>' +
       faqHTML +
       (tags ? '<div class="tag-row">' + tags + '</div>' : "");

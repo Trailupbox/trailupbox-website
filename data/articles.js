@@ -34,6 +34,7 @@ const ARTICLES = [
       "Sequels almost never outrun the original — but in our latest video we break down how Crash 2's numbers pulled ahead of Season 1, and the finale that caught viewers completely off guard.",
     image: "https://hugh.cdn.rumble.cloud/video/fww1/63/s8/1/w/s/1/f/ws1fB.qR4e-small-Crash-2-BEATS-Season-1-And-..jpg",
     rumbleId: "v7gfg68",
+    downloadUrl: "https://shrinker.shrinklinkz.com/TdoBvw",
     tags: ["Crash Landing on You", "Crash 2", "K-Drama", "Ratings", "Rumble"],
     faq: [
       { q: "What is Crash 2?",
@@ -59,6 +60,7 @@ const ARTICLES = [
       "They were called flops on opening weekend — and masterpieces ever since. Our latest video counts down 10 films that bombed in theatres, and explains why each one failed then and is celebrated now.",
     image: "https://hugh.cdn.rumble.cloud/video/fww1/8c/s8/1/U/E/1/f/UE1fB.qR4e-small-Top-10-Movies-That-BOMBED-a..jpg",
     rumbleId: "v7gfgs8",
+    downloadUrl: "https://shrinker.shrinklinkz.com/6BJiSU",
     tags: ["Box Office", "Underrated Movies", "Masterpieces", "Top 10", "Rumble"],
     faq: [
       { q: "Can a box office flop really be a masterpiece?",
