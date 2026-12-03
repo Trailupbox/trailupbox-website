@@ -34,7 +34,7 @@ const ARTICLES = [
       "Sequels almost never outrun the original — but in our latest video we break down how Crash 2's numbers pulled ahead of Season 1, and the finale that caught viewers completely off guard.",
     image: "https://hugh.cdn.rumble.cloud/video/fww1/63/s8/1/w/s/1/f/ws1fB.qR4e-small-Crash-2-BEATS-Season-1-And-..jpg",
     rumbleId: "v7gfg68",
-    downloadUrl: "https://shrinker.shrinklinkz.com/TdoBvw",
+    downloadUrl: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
     tags: ["Crash Landing on You", "Crash 2", "K-Drama", "Ratings", "Rumble"],
     faq: [
       { q: "What is Crash 2?",
