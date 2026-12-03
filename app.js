@@ -689,6 +689,11 @@
         esc(a.youtubeId) + '" title="' + esc(a.title) + '" loading="lazy" ' +
         'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
         'allowfullscreen></iframe></div>'
+      : a.rumbleId
+      ? '<div class="video-embed"><iframe src="https://rumble.com/embed/' +
+        esc(a.rumbleId) + '/" title="' + esc(a.title) + '" loading="lazy" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'allowfullscreen></iframe></div>'
       : "";
 
     var tags = (a.tags || []).map(function (t) {

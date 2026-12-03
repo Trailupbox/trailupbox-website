@@ -13,6 +13,8 @@
       a styled gradient if an image is missing.
    5. "youtubeId" — optional; the article page embeds that
       video near the top and the hero gets a Watch button.
+      "rumbleId" — optional alternative; embeds that Rumble
+      video near the top instead (use one or the other).
    6. "body" — array of strings. A string starting with "## "
       becomes a section heading. Light markdown works inside
       paragraphs: **bold**, *italic*, [link text](https://...).
@@ -24,387 +26,53 @@
 
 const ARTICLES = [
   {
-    slug: "best-christmas-movies-hidden-gems-klaus-binge-box",
-    title: "10 Christmas Movies to Watch This Year — and the Hidden Gem Almost Nobody Has Opened",
+    slug: "crash-2-beats-season-1-finale",
+    title: "Crash 2 Beats Season 1 — And a Finale Nobody Expected",
     category: "News",
-    date: "2026-11-30",
+    date: "2026-12-03",
     excerpt:
-      "Almost half of all Christmas viewing went to just four movies. Here are the three the whole world is watching — plus seven treasures it walked straight past, ending with Klaus, the highest-rated Christmas film on TMDB.",
-    image: "assets/binge_thumb_upload.jpg",
-    youtubeId: "BDksj5wX7zI",
-    tags: ["christmas movies to watch", "best christmas movies on netflix", "klaus netflix", "hidden christmas movies", "christmas movies 2026", "binge box", "christmas movie list", "underrated christmas films"],
+      "Sequels almost never outrun the original — but in our latest video we break down how Crash 2's numbers pulled ahead of Season 1, and the finale that caught viewers completely off guard.",
+    image: "https://hugh.cdn.rumble.cloud/video/fww1/63/s8/1/w/s/1/f/ws1fB.qR4e-small-Crash-2-BEATS-Season-1-And-..jpg",
+    rumbleId: "v7gfg68",
+    tags: ["Crash Landing on You", "Crash 2", "K-Drama", "Ratings", "Rumble"],
     faq: [
-      { q: "What is the highest-rated Christmas movie on TMDB?",
-        a: "Klaus (2019), rated 8.2 on TMDB — higher than every classic. It is Netflix's first Oscar-nominated animated film, and it tops this list." },
-      { q: "Which Christmas movie is number one in the world right now?",
-        a: "Guarding Stars on Netflix, with 27.6 million views in its debut week — more than the next two titles combined." },
-      { q: "What is the newest Christmas movie on this list?",
-        a: "Holiday Ever After, which premiered last night and streams from today on Hallmark Plus, Disney Plus and Hulu — the first Hallmark movie ever filmed inside Walt Disney World." },
-      { q: "Which Christmas movies on this list are best for grown-ups?",
-        a: "The Ref (1994) on Prime Video — a sharp comedy where a burglar ends up saving a fighting couple's marriage on Christmas Eve." },
-      { q: "Where can I watch Robin Robin?",
-        a: "On Netflix. It is a 32-minute stop-motion film from Aardman about a little robin raised by mice." }
+      { q: "What is Crash 2?",
+        a: "Crash 2 is the sequel season to the hit K-drama Crash Landing on You. Our video above breaks down how its run compares with Season 1 — the ratings story, the episode that pulled level, and the finale everyone is talking about." },
+      { q: "Did Crash 2 really beat Season 1?",
+        a: "That is exactly what the video above sets out to show: it walks through the ratings comparison between the two seasons — including the episode that hit 4.4%, tying Season 1's benchmark — and explains where the sequel pulled ahead, before the finale nobody expected. Watch the full breakdown in the embedded video." }
     ],
     body: [
-      "Almost half of all Christmas viewing this year went to just **four movies**. The same four. Again. But hiding right beside them is the greatest Christmas film of the streaming age — and almost nobody has pressed play on it. Here is the full countdown: first, the three the whole world is watching, then seven treasures the world walked straight past.",
-      "## The Ones Everyone Knows",
-      "**#10 — The Christmas Chronicles (Netflix).** Kurt Russell is the coolest Santa ever put on screen, and the film just crashed back into America's daily Top Ten. Two kids, one crashed sleigh, one unforgettable night. If your family has somehow never seen it, tonight is the night to fix that.",
-      "**#9 — Robin Robin (Netflix).** Thirty-two minutes of pure stop-motion gold. A little robin, raised by mice, who only wants to prove she belongs. Aardman made it — every frame is handmade love. Short, perfect, impossible to forget.",
-      "**#8 — The Ref (Prime Video, 1994).** This one is for the grown-ups. A burglar takes a fighting couple hostage on Christmas Eve — and ends up saving their marriage instead. Denis Leary at his absolute sharpest. The Christmas movie nobody recommends. Until now.",
-      "## The Treasures the World Walked Past",
-      "**#7 — Jingle Jangle (Netflix).** A stolen invention, a broken toymaker, one brave granddaughter. A full musical fantasy bursting with colour. It released in 2020 — and the world forgot it. The world was wrong.",
-      "**#6 — A Boy Called Christmas (Netflix).** Before Santa was Santa, he was just a boy named Nikolas. With Maggie Smith, Kristen Wiig and Jim Broadbent, this is an origin story with a real beating heart. Families find this one by accident — then they keep it forever.",
-      "**#5 — All for Christmas (Netflix).** Right now, it sits at number three in America — the freshest hit on this entire list. Romance, snow, and a town that refuses to give up. The world found this one fast. It earned it.",
-      "**#4 — That Christmas (Netflix).** Richard Curtis wrote it — the man behind Love Actually — and Brian Cox is the voice of Santa himself. Three small stories, one stormy Christmas Eve. It got buried under louder titles in 2024. Dig it out: it is Curtis at his warmest.",
-      "**#3 — Holiday Ever After (Hallmark Plus, Disney Plus, Hulu).** It premiered last night and streams from today — the first Hallmark movie ever filmed inside Walt Disney World. Lacey Chabert makes a wish, and the park answers. Brand new, barely covered, genuinely magical.",
-      "## The World's Number One — and the Treasure at the Top",
-      "**#2 — Guarding Stars (Netflix).** This is the world's number one Christmas film right now: **27.6 million views in its debut week** — more than the next two titles combined. Leighton Meester and Jared Padalecki, one guarded heart, melting. The whole planet is watching it. Now you know why.",
-      "**#1 — Klaus (Netflix, 2019).** And now, the treasure. Netflix's first Oscar-nominated animated film: a selfish postman, a reclusive toymaker, one small act of kindness. On TMDB, it is the highest-rated Christmas film there is — **8.2, higher than every classic you can name**. Almost no one watched it. Almost everyone who does, cries. That is not a review. That is a warning.",
-      "So here is your Christmas, sorted: three films the world is watching, seven it should be. Start with Klaus tonight — then come back and tell us we were wrong.",
-      "## Watch the Full Countdown on Binge Box",
-      "Every title on this list — the hits, the hidden gems and the number one treasure — is counted down in the full Binge Box video on the Trailupbox YouTube channel. Watch it there, then build your Christmas watchlist."
+      "Every K-drama fan knows the rule: the sequel never beats the original. **Crash 2** — the follow-up season to *Crash Landing on You* — was supposed to prove that rule one more time. In our latest video, embedded above, we go through the numbers and the story beats that say otherwise.",
+      "## The Numbers, As Broken Down in the Video",
+      "The video compares the two seasons side by side: how Crash 2's ratings run built episode by episode, the night it pulled a **4.4% rating to tie Season 1's benchmark**, and the point where the sequel season moved ahead of the original's pace. It is a closer race than the headlines suggest — and that is exactly what makes the finish interesting.",
+      "## A Finale Nobody Expected",
+      "Then there is the ending. The video walks through the finale and why it landed the way it did — a closing stretch that caught even long-time viewers off guard, and the moment fans are still arguing about. We are not spoiling it here; the full breakdown, with the scenes and the numbers, is in the video above.",
+      "Watch it here on this page, or [watch Crash 2's full breakdown on Rumble](https://rumble.com/v7ilt3q-crash-2-beats-season-1-and-a-finale-nobody-expected-seoul-box-4.html). Team Season 1 or Team Crash 2 — tell us in the comments which run you think was stronger."
     ]
   },
   {
-    slug: "valak-real-demon-behind-the-nun-ars-goetia",
-    title: "Valak: The Real Demon Behind The Nun — Hollywood Changed Almost Everything",
-    category: "News",
-    date: "2026-11-30",
+    slug: "top-10-box-office-bombs-that-are-masterpieces",
+    title: "Top 10 Movies That Bombed at the Box Office — But Are Actually Masterpieces",
+    category: "Recommendation",
+    date: "2026-12-03",
     excerpt:
-      "The real Valak is not a nun at all. In the Ars Goetia, entry 62 is a winged child riding a two-headed dragon — a President of Hell who answers questions. Here is what Hollywood rebuilt, and why.",
-    image: "assets/myth_thumb_upload.jpg",
-    youtubeId: "rItlYkzRC8c",
-    tags: ["valak real demon", "valak ars goetia", "the nun true story", "conjuring valak explained", "valak president of hell", "myth box", "demon valak history", "valac goetia"],
+      "They were called flops on opening weekend — and masterpieces ever since. Our latest video counts down 10 films that bombed in theatres, and explains why each one failed then and is celebrated now.",
+    image: "https://hugh.cdn.rumble.cloud/video/fww1/8c/s8/1/U/E/1/f/UE1fB.qR4e-small-Top-10-Movies-That-BOMBED-a..jpg",
+    rumbleId: "v7gfgs8",
+    tags: ["Box Office", "Underrated Movies", "Masterpieces", "Top 10", "Rumble"],
     faq: [
-      { q: "What does the real Valak look like?",
-        a: "In the Ars Goetia, Valak (entry 62) is described as a small boy with angel's wings, riding a two-headed dragon — not a nun." },
-      { q: "What is Valak's rank in the Ars Goetia?",
-        a: "President of Hell — a ruler of legions, listed among the catalogue's seventy-two demons alongside kings, dukes and princes." },
-      { q: "What powers does the original Valak have?",
-        a: "He reveals hidden treasures and shows where serpents hide. The old magicians summoned him for knowledge and gold — he answers questions and trades in secrets." },
-      { q: "How much did The Nun (2018) earn?",
-        a: "Over $365 million, making it the most successful Conjuring film of its time. Valak first appeared in The Conjuring 2 in 2016." },
-      { q: "Why did the films make Valak a nun?",
-        a: "Because a demon inside the holiest figure in a believer's world frightens more than any fantasy creature — James Wan took the spectral entity Lorraine Warren described haunting her home and gave that shadow a habit." }
+      { q: "Can a box office flop really be a masterpiece?",
+        a: "Yes — box office measures an opening weekend, not a film's quality. Plenty of films were marketed badly, released at the wrong moment or simply arrived ahead of their audience, then found their viewers on home video and streaming and were re-evaluated by critics. The video above counts down ten of the clearest cases." },
+      { q: "Where can I watch the full Top 10 countdown?",
+        a: "Right here — the full video is embedded at the top of this article. You can also watch it on Rumble, where the Trailupbox channel posts its long-form videos." }
     ],
     body: [
-      "She is the face that haunts the Conjuring universe — the nun, the yellow eyes, the silence before the scream. But here is the truth nobody tells you: **the real Valak is not a nun at all.** He is not even a \"he\" that you would recognise. In the oldest demon book in the world, Valak looks nothing like the films — and tonight, we open that book.",
-      "## The Demon Hollywood Built",
-      "Valak first appeared in **The Conjuring 2, in 2016** — a shadow in a painting, a name on a bookshelf. Then, in 2018, **The Nun** gave her a face: Bonnie Aarons, pale as a corpse, eyes like a dead fire. That single film earned **over $365 million** — the most successful Conjuring film of its time. A demon had become a superstar.",
-      "But walk into the old books, and she vanishes.",
-      "## What the Ars Goetia Actually Says",
-      "The book is called the **Ars Goetia**, written in the sixteen hundreds — a catalogue of seventy-two demons: kings, dukes, princes, and Presidents of Hell. Valak is in there, at **entry number sixty-two**. His rank? **President** — a ruler of legions.",
-      "And his description will stop your breath. Not a nun. Not a woman. Not a shadow in a habit. **A small boy. A child with angel's wings, riding a dragon with two heads.** That is Valak. That has always been Valak.",
-      "His power was never the jump scare. Ask him, and he reveals hidden treasures. Ask him, and he shows you where the serpents hide. The old magicians did not fear him the way you do — they summoned him, for knowledge, for gold.",
-      "## Why Hollywood Turned Him Into a Nun",
-      "Because James Wan understood something the old books never tried. A boy on a dragon belongs in a fantasy. But a nun belongs in your faith. Take the holiest figure in a believer's world — and put a demon inside her. That is not makeup. That is blasphemy as a weapon.",
-      "Lorraine Warren herself described a spectral entity haunting her home. Wan took that shadow and gave it a habit. The fear you feel is not of the face — it is of what the face has stolen.",
-      "## The Librarian They Turned Into an Executioner",
-      "Here is the detail that changes everything. In the oldest telling, Valak does not hunt souls. He does not crawl out of paintings. **He answers questions. He trades in secrets.** The films took a librarian of Hell — and turned him into its executioner.",
-      "Even the name on screen is a trick of light. In The Conjuring 2, the name hides everywhere: on books, on blocks, on the Warrens' own kitchen wall. Ed and Lorraine defeat her by speaking her name — because in the old magic, knowing a demon's true name is holding its leash. The films kept that one true thing. Everything else, they invented. Brilliantly.",
-      "So the next time she appears behind a hero — in a corridor, in the dark, in total silence — remember what is really standing there. Not a nun. Never a nun. A winged child of the old world, riding a two-headed dragon, wearing a stolen face — because the stolen face scares you more. Hollywood did not find Valak in the darkness. Hollywood built her out of yours.",
-      "## Watch the Full Story on Myth Box",
-      "The complete journey from the Ars Goetia to the Conjuring universe — every contrast between the real Valak and the one on screen — is told in the full Myth Box video on the Trailupbox YouTube channel. Watch it tonight. Sleep well."
-    ]
-  },
-  {
-    slug: "the-last-of-us-season-3-filming-stopped-final-season",
-    title: "The Last of Us Season 3 — Filming Has Stopped, the Creator Left, and It's the Final Season",
-    category: "News",
-    date: "2026-11-30",
-    excerpt:
-      "The Last of Us Season 3 shut down production on November 18 and resumes January 17. Gabriel Luna says filming \"probably won't end until March\" — here is every date, departure and quote that matters.",
-    image: "assets/demand_thumb_AI.jpg",
-    youtubeId: "xEr4XiLXUPc",
-    tags: ["the last of us season 3", "last of us season 3 filming", "last of us season 3 release date", "gabriel luna last of us", "neil druckmann leaves last of us", "last of us final season", "demand box", "kaitlyn dever abby"],
-    faq: [
-      { q: "Why did The Last of Us Season 3 stop filming?",
-        a: "Production paused on November 18 for scheduling reasons — a World Cup window is swallowing the calendar. It is not a scandal, and filming resumes on January 17." },
-      { q: "When does The Last of Us Season 3 finish filming?",
-        a: "The official listings say February, but Gabriel Luna — who plays Tommy — said this month: \"We probably won't end until March.\" Filming began on March 2 in Vancouver." },
-      { q: "Is Season 3 the final season of The Last of Us?",
-        a: "That is the plan inside HBO. Chief Casey Bloys has said it openly and Craig Mazin is building season three as the final chapter, though HBO has not officially stamped the word \"final\" on it yet." },
-      { q: "Why did Neil Druckmann leave The Last of Us?",
-        a: "Druckmann, the game's creator and the show's co-architect, left in July 2025. Craig Mazin now carries the ending alone as sole showrunner." },
-      { q: "When will The Last of Us Season 3 release?",
-        a: "HBO says 2027, and Gabriel Luna points to late 2027. With filming ending around February or March and enormous post-production, late 2027 is the honest window." },
-      { q: "Who plays Abby in Season 3?",
-        a: "Kaitlyn Dever leads the season as Abby. Danny Ramirez is out, with Jorge Lendeborg Jr. stepping in as Manny; Patrick Wilson, Peter Sarsgaard and Laura Bailey — the Abby of the games — also join." }
-    ],
-    body: [
-      "The cameras have stopped on **The Last of Us**. Not for a holiday. Not for a rewrite celebration. **Season three has shut down production** — and when it comes back, it comes back to end. This is the full truth of where season three stands: every date, every departure, every quote that matters.",
-      "## The Stop Itself",
-      "Filming began on **March 2, in Vancouver**, under the working title on the call sheets: *Calm Current*. Nine months of shooting were planned. Then, on **November 18, the set went dark**. Production is paused until **January 17**.",
-      "The reason is scheduling, not scandal — a World Cup window is swallowing the calendar. So no, the show is not in trouble. But the finish line just moved. A long way.",
-      "## \"We Probably Won't End Until March\"",
-      "Listen to the man playing Tommy. **Gabriel Luna** said it plainly this month: *\"We probably won't end until March.\"* March — a full year of filming, start to finish. The official listings say February. Luna says March. Believe the man on the set.",
-      "His other words should chill every fan: *\"It is an end-of-an-era type thing.\"* And: *\"The last of us remain.\"*",
-      "## The Final Season — and the Creator Who Left",
-      "Because this is the final season. HBO's chief, **Casey Bloys**, has said it openly, and **Craig Mazin** is building season three as the final chapter. HBO has not stamped the word \"final\" on a poster yet — but inside the building, that is the plan. One more season. Abby's season. Then goodbye.",
-      "And the man who created this world is already gone. **Neil Druckmann left in July 2025** — the game's creator, the show's co-architect. Craig Mazin now carries this ending alone. That is the biggest change nobody is talking about: the story that broke a million hearts will be finished by one man's hand.",
-      "## The Cast Has Shifted Too",
-      "**Kaitlyn Dever** leads the season as Abby — this is part two of the game, her half of the story. **Danny Ramirez is out**; scheduling took him. **Jorge Lendeborg Jr.** steps in as Manny. And watch the new names joining the family: **Patrick Wilson. Peter Sarsgaard.** And **Laura Bailey** — the Abby of the games herself. The old world is blessing the new one.",
-      "## So When Do You Actually See It?",
-      "Here is the honest math — no invented dates. Filming ends around February or March. Post-production on this show is enormous. HBO says **2027**; Luna points to **late 2027**. That is your window: late twenty twenty-seven.",
-      "The cameras have stopped — but only so the ending can be built properly. One season left. One story left to finish. And when those cameras roll again in January, they roll toward goodbye.",
-      "## Watch the Full Breakdown on Demand Box",
-      "Every date, every departure and every quote on season three — the pause, the final-season plan and the late-2027 window — is broken down in the full Demand Box video on the Trailupbox YouTube channel."
-    ]
-  },
-  {
-    slug: "what-if-steve-rogers-keeps-mjolnir-avengers-doomsday",
-    title: "What If Steve Rogers Keeps Mjolnir in Avengers: Doomsday?",
-    category: "News",
-    date: "2026-11-30",
-    excerpt:
-      "A new Doomsday spot shows Steve Rogers at the von Doom family tomb — and Mjolnir flies into his hand. What if he never gives the hammer back? We run the war against Doom, beat by beat.",
-    image: "assets/whatif_thumb_AI.jpg",
-    youtubeId: "DBtB589AYOM",
-    tags: ["steve rogers mjolnir doomsday", "avengers doomsday spot", "captain america mjolnir", "steve rogers vs doom", "what if box", "avengers doomsday steve rogers", "malachi von doom tomb", "mjolnir worthy"],
-    faq: [
-      { q: "What happens in the new Avengers: Doomsday spot?",
-        a: "Steve Rogers kneels at the von Doom family tomb in Latveria, where the name Malachi von Doom — Doom's dead son — is carved. Mjolnir flies into Steve's hand, and he leaves the ground." },
-      { q: "What does Peggy say in the spot?",
-        a: "When Steve's son asks if he can fly, turn into fire or shoot lasers, Steve says he can't do any of that — and Peggy answers: \"He does what needs to be done.\"" },
-      { q: "What powers would Steve Rogers have if he kept Mjolnir?",
-        a: "True flight at storm speed, lightning, and strength that once held back Thanos — combined with his shield: god-power with a soldier's discipline." },
-      { q: "Could Steve Rogers with Mjolnir beat Doctor Doom?",
-        a: "He could match Doom's sky, break his armies and buy the world time — but Doom has studied and robbed gods before, and his greatest weapon is patience. The hammer alone was never going to win this war." },
-      { q: "Can Doom steal Mjolnir from Steve?",
-        a: "Mjolnir cannot be stolen from worthy hands — it can only be surrendered, or outlived. That is why Doom would chase the man holding it, not the hammer." }
-    ],
-    body: [
-      "Steve Rogers just flew. Not in a memory. Not in a trailer for the past. A **new Doomsday spot** dropped this week: Steve kneels at the tomb of Doom's own family, holds out his hand — and **Mjolnir answers**. Then Captain America leaves the ground. So tonight, we ask the forbidden question: **what if he never gives the hammer back?** What if Steve Rogers keeps Mjolnir — against Doom?",
-      "## The Moment Itself Is Real",
-      "The spot shows Steve at the **von Doom tomb in Latveria**. A name is carved there: **Malachi von Doom** — Doom's dead son. Steve is not there to fight. His own son asks him the question first: *\"Can you fly? Turn into fire? Shoot lasers?\"* Steve smiles: *\"No. I can't do any of that.\"* And Peggy answers for him: *\"He does what needs to be done.\"*",
-      "Then the hammer flies into his hand. And so does he.",
-      "## The War Version of That Scene",
-      "Steve with Mjolnir is not Steve plus a weapon — the hammer rewrites what his body can do. **Flight**, true flight, at storm speed. **Lightning** — the full fury of Asgard's sky. Strength that once held back Thanos himself. And a shield in the other hand: attack and defence, god-power and a soldier's discipline. We saw ninety seconds of it against Thanos. Doom gets the full film of it.",
-      "## But Doom Is Not Thanos",
-      "Here is where the fantasy must slow down. **Doom is not Thanos.** Thanos was a fist. Doom is a mind wrapped in sorcery and science. He has studied gods. He has robbed gods. In the old stories, he stole the Beyonder's power — he has worn the cosmos like a coat. A hammer is a weapon. Doom collects weapons.",
-      "So the real question is not Steve's power. It is Steve's **worthiness** — that is the hammer's true lock. Mjolnir cannot be stolen from worthy hands; it can only be surrendered, or outlived. Doom's magic broke Magneto's pull in that same spot — the mask moved, the man inside it did not fall. But lightning is not magnetism, and Steve is not Magneto.",
-      "## The Price Tag on the Hammer",
-      "Picture the tomb again. Now picture the battlefield: Steve descends through Doom's sky, shield first, hammer high. Every Doombot that rises, falls burning. Every spell meets a storm that answers back. For the first time, Doom faces a god who fights like a soldier — and thinks like a general.",
-      "And yet. Doom's greatest weapon was never power. It is patience. The trap inside the trap. He let Steve come to the tomb for a reason — a grieving father, a carved name, a watching sky. If Steve keeps the hammer, Doom will not chase it. He will chase the man holding it: **James. Peggy. The quiet life Steve chose.** That is the price tag on Mjolnir's power.",
-      "So, the verdict of this what-if? Steve with the hammer can match Doom's sky. He can break Doom's armies. He can buy the world time. But the hammer was never going to win this war. *\"He does what needs to be done\"* — that line is not about power. It never was. It is about the moment Steve puts the hammer down, and picks up whatever Doom fears most: **himself.**",
-      "Tomorrow, the world sees the new sneak peek. Watch Steve's hand. Watch what it reaches for.",
-      "## Watch the Full What If on Trailupbox",
-      "The complete breakdown — the tomb spot, the powers ladder, Doom's counter and the final verdict — plays out in the full What If Box video on the Trailupbox YouTube channel. Watch it there and decide whose side the hammer is really on."
-    ]
-  },
-  {
-    slug: "hunger-games-sunrise-on-the-reaping-box-office-thanksgiving-record",
-    title: "Hunger Games: Sunrise on the Reaping Box Office — the Record Monday and the $90M Comedy That Beat Disney",
-    category: "News",
-    date: "2026-11-30",
-    excerpt:
-      "Sunrise on the Reaping opened to $119.3M domestic and $224.3M worldwide, then set a franchise Monday record — while the $90M Focker-in-Law beat Disney's $200M+ Hexed.",
-    image: "assets/blockbuster_thumb_upload.jpg",
-    youtubeId: "c8XNSAZcfJI",
-    tags: ["Hunger Games", "Box Office", "Thanksgiving 2026", "Focker-in-Law", "Hexed"],
-    faq: [
-      { q: "How much did Hunger Games: Sunrise on the Reaping make on its opening weekend?",
-        a: "It opened to $119.3 million domestic and $224.3 million worldwide — confirmed actuals, with only Mockingjay Part One opening bigger at home in franchise history." },
-      { q: "What box office record did Sunrise on the Reaping set on Monday?",
-        a: "It made nearly $13 million on its first Monday, the biggest first Monday in Hunger Games history, breaking a Catching Fire record that had stood for thirteen years." },
-      { q: "Did Focker-in-Law really beat Disney's Hexed?",
-        a: "Yes, at the bank. After five days the comedy stood near $40 million against the cartoon's roughly $33 million — despite Hexed opening ahead on Wednesday — and Focker-in-Law cost $90 million to Hexed's $200 million-plus." },
-      { q: "How is Dune: Part Three tracking in Korea?",
-        a: "Dune: Part Three had 107,075 advance bookings in Korea, where it opens on December 16." },
-      { q: "What powered the Hunger Games opening audience?",
-        a: "Women made up 67% of the opening crowd, and IMAX contributed $16.3 million domestic and $26.4 million worldwide — Lionsgate's biggest global IMAX opening ever." }
-    ],
-    body: [
-      "A ninety-million-dollar comedy just beat Disney — not on reviews, not on buzz, at the bank. And above them both, **Hunger Games: Sunrise on the Reaping** did something no Hunger Games film has ever done before. Thanksgiving weekend rewrote the record book, and the confirmed actuals — not estimates — tell a stranger story than the headlines.",
-      "## The King Opens at Number One",
-      "Sunrise on the Reaping opened at number one with **$119.3 million at home** and **$224.3 million around the world**. Those are confirmed actuals. Only one film in this franchise ever opened bigger domestically — Mockingjay Part One — and it won by less than three million.",
-      "Ten days in, the crown looks heavier. The domestic total now stands near **$232 million**, having crossed $200 million on Saturday as if it were nothing.",
-      "## A Weak Thanksgiving, Carried by One Film",
-      "Thanksgiving was supposed to slow it down. Instead, Black Friday handed it **$22.5 million in a single day**, across four thousand theatres. The holiday frame as a whole earned less than last year — $224 million against $290 million — a weak Thanksgiving, carried almost alone by one film.",
-      "Then came the record nobody expected. Monday is the day every film falls off a cliff. Sunrise on the Reaping made **nearly $13 million on its first Monday** — the biggest first Monday in franchise history. Catching Fire's record had stood for thirteen years. It fell on a Monday.",
-      "## Who Is Powering It",
-      "Listen to who is buying the tickets: **67% of the opening crowd were women**. Millennial women are this franchise's engine. IMAX gave it $16.3 million at home and $26.4 million worldwide — the biggest global IMAX opening Lionsgate has ever had. Its second weekend fell only about **51%**, which for a franchise film is not a drop but a grip. The last film, The Ballad of Songbirds and Snakes, earned $166 million in its entire life. This one passed that before its second weekend ended.",
-      "## The Street Fight Underneath the Throne",
-      "Wednesday, Disney's **Hexed** opened ahead: $7.6 million against **Focker-in-Law's** $5.3 million. Case closed? Thanksgiving Day said otherwise. Focker-in-Law jumped 45% to $7.7 million; Hexed fell 42% to $4.5 million — a three-million-dollar swing in twenty-four hours.",
-      "Five days on, the comedy stands near **$40 million** and the cartoon trails near **$33 million**. And here is the knife inside those numbers: the comedy cost **$90 million** to make. The cartoon cost **over $200 million**. Disney spent double — and finished second.",
-      "## Korea, Dune and One Line for Ramayana",
-      "In Korea, **White Blast** held number one for an eleventh straight day, with 93,000 admissions on Saturday alone. And **Dune: Part Three** is quietly loading its guns: **107,075 advance bookings** in Korea, where it opens on December 16. Remember that number.",
-      "One line from the worldwide chart: **Ramayana** now stands at ₹1,814.55 crore — the second-highest-grossing Indian film in history. One line. It has earned exactly one line.",
-      "So the Thanksgiving verdict at the bank? The king got richer, the records got rewritten, and a little comedy taught Disney a two-hundred-million-dollar lesson. Never bet against the audience that shows up hungry.",
-      "## Watch the Full Chart on Blockbuster Box",
-      "Every confirmed figure from the Thanksgiving chart — the Hunger Games records, the Focker-versus-Hexed swing and the Korea numbers — is broken down in the full Blockbuster Box video on the Trailupbox YouTube channel."
-    ]
-  },
-  {
-    slug: "100-days-of-deception-finale-ratings-dip-controversy",
-    title: "100 Days of Deception Finale: The 9.5% Ratings Dip and the Controversy That Split Korea",
-    category: "News",
-    date: "2026-11-30",
-    excerpt:
-      "The 100 Days of Deception finale ran 140 minutes — but episode 15 dipped to 9.5% as the collaborator controversy erupted. Writer Ryu Bo-ri's defence, plus every K-drama number.",
-    image: "assets/seoul_thumb_upload.jpg",
-    youtubeId: "PIAzjLvnfy8",
-    tags: ["100 Days of Deception", "K-Drama", "tvN", "Ratings", "Good Partner 2"],
-    faq: [
-      { q: "What were the 100 Days of Deception episode 15 ratings?",
-        a: "Episode 15 scored 9.5% nationwide and 10.1% in Seoul — down from episode 14's series high of 11.7%, which peaked at 13.0%." },
-      { q: "Why did the ratings dip on finale weekend?",
-        a: "Many viewers objected to how the drama portrayed its collaborator hero, Kim Tae-woong, and found an apology scene in episode 14 rushed. Some announced they were giving up on the show." },
-      { q: "What did writer Ryu Bo-ri say about the controversy?",
-        a: "Speaking on November 26, she asked how ordinary people in 1932 came to join the independence movement, arguing that nobility is where her characters arrive, not where they begin." },
-      { q: "When is The Perfect Lie finale?",
-        a: "The Perfect Lie, which hit a best-ever Saturday rating of 4.0%, airs its finale on December 5." },
-      { q: "How is Good Partner 2 performing against season one?",
-        a: "Season two hit a high of 9.8% on Friday and 8.9% on Saturday, but season one averaged 13.7% at the equivalent point — so the sequel is loved, yet still behind." }
-    ],
-    body: [
-      "The finale of **100 Days of Deception** aired last night, and it did not end quietly. The final episode ran a full 140 minutes on tvN, with Netflix carrying it to the world the same night — and it closed in the middle of a national argument: a ratings dip on finale weekend, a furious section of the audience, and a writer who had to step forward and defend her own story in public.",
-      "This was supposed to be a coronation. Instead, finale weekend became the most divided moment of the show's entire run.",
-      "## A Climax That Returned to Where It All Began",
-      "The finale's climax circled back to the story's starting point: Gyeongseong Station, 1932, at the farewell ceremony for the League of Nations commission. Lee Ga-kyeong stands in the interpreter's place — Kim You-jung, in the exact spot the story opened with. Above them, on a train roof, Yoo So-ran waits with a sniper rifle in her hands, while Philip holds a camera.",
-      "Director Yoo In-shik had promised exactly this. *\"The climax of this drama,\"* he said, *\"is the final episode.\"* On the night, he was not exaggerating.",
-      "## The Number That Shocked Everyone",
-      "Here is the dip. Episode fifteen, on Saturday night, scored **9.5% nationwide** and **10.1% in Seoul** — still number one everywhere, but episode fourteen had hit **11.7%**, a series high with a peak of **13.0%**. Two full points, gone, on finale weekend.",
-      "Finales are supposed to climb. This one slipped — and Korea thinks it knows exactly why.",
-      "## The Argument Swallowing the Show",
-      "The hero, Kim Tae-woong, belongs to a collaborator's world, and the drama made that world soft: an elite interpreter for the Governor-General, the adopted son of a Japanese official. Viewers say the drama wrapped his choices in romance — that his anguish was filmed more tenderly than his guilt. One apology scene in episode fourteen felt rushed to many.",
-      "One viewer wrote it plainly, and thousands agreed: *\"I wanted to watch. The early reviews were good. But I am giving up.\"* On finale weekend, that sentence was everywhere.",
-      "## The Writer Answers",
-      "The pressure grew so loud that writer **Ryu Bo-ri** spoke on November 26. Her defence is a single question: *\"How did ordinary people in 1932 come to join the independence movement?\"*",
-      "Her point: nobility is where her characters arrive — not where they begin. Judge the destination, she says, not the first step. Korea is still arguing about whether that is enough.",
-      "## The Rest of the Weekend Chart",
-      "While the argument raged, a quieter show had its best month. **The Perfect Lie** on MBC hit **4.0%** on Saturday — its best Saturday ever — after episode nine touched **5.7%** on the back of Seo Hyun-jin's arrest scene. From a 1.9% start to the edge of five, with its finale landing December 5.",
-      "The sequel fight is getting louder, too. **Good Partner 2** scored **9.8%** on Friday, a season-two high, then **8.9%** on Saturday with a peak of 12.2% — and Saturday's young audience crowned it number one. But season one averaged **13.7%** by this point. The sequel is loved. It is also behind. Both things are true, and that is the whole debate.",
-      "Two quick lines to close the chart: **Final Table** tied its own series low at **1.6%**, and **Nine to Six** slipped from 3.6 to **3.1%**, with its third episode landing Wednesday.",
-      "## Watch the Full Story on Seoul Box",
-      "Did the finale earn its forgiveness — 140 minutes, one station, one sniper's scope? Watch the full Seoul Box breakdown on the Trailupbox YouTube channel for the complete finale story, the controversy and every ratings number from the weekend."
-    ]
-  },
-  {
-    slug: "nicole-scherzinger-thom-evans-split-fincher-last-movie",
-    title: "Nicole Scherzinger and Thom Evans Are Over — His Own Words, Her Silence, and Fincher's \"Last Movie\"",
-    category: "Celebrity News",
-    date: "2026-11-30",
-    excerpt:
-      "Thom Evans confirmed the split with Nicole Scherzinger himself after seven years — and she has said nothing. Plus Fincher's \"last movie\" line, Trejo's rebellion and LA's 5.0 earthquake.",
-    image: "assets/gossip_thumb_upload.jpg",
-    youtubeId: "Q8DL_ylmJdo",
-    tags: ["Nicole Scherzinger", "Thom Evans", "David Fincher", "Danny Trejo", "Celebrity News"],
-    faq: [
-      { q: "What did Thom Evans say about the split?",
-        a: "In his own Instagram statement on Friday, he wrote: \"It is with a heavy heart that I share that Nicole and I are no longer together,\" adding that this was not the outcome he had hoped for after seven years together." },
-      { q: "Has Nicole Scherzinger responded?",
-        a: "No. She has made no statement and no post about the split." },
-      { q: "Did David Fincher announce his retirement?",
-        a: "No. On The Big Picture podcast he said, \"I could see this being my last movie,\" about Cliff Booth — but there is no announcement and no retirement, just a door left open." },
-      { q: "What did Danny Trejo say about the Daily Wire film?",
-        a: "He told TMZ he tried to quit Pawn Shop but was told the studio would sue him, so he changed some of the lyrics instead. The Daily Wire has not responded." },
-      { q: "How did Bronson Reed die?",
-        a: "WWE confirmed on Friday that Bronson Reed (Jermaine Haley), 38, died of medical complications while recovering from Crown Jewel injuries — broken ribs and a torn kidney." }
-    ],
-    body: [
-      "He wrote the statement. She has said nothing. Seven years, one engagement, one Instagram story — and just like that, **Nicole Scherzinger** is single again. His own words are heavier than you think, and the silence from her side is the loudest part of the story.",
-      "## \"It Is With a Heavy Heart\"",
-      "On Friday, **Thom Evans** posted the words himself: *\"It is with a heavy heart that I share that Nicole and I are no longer together.\"* He wrote of *\"seven years of love, commitment and believing in a future together,\"* and added: *\"This is not the outcome I had ever hoped for.\"* He wished her happiness. He signed it with an x.",
-      "And Nicole? Not one word. Not one post.",
-      "They met on X Factor in 2019. He proposed in June 2023. She said yes — the wedding never came. Reports say they quietly split in early October: friends, still; finished, completely. Her old words now read like a letter from another life: *\"I cannot wait to have children.\"*",
-      "## Fincher Says the Quiet Part Out Loud",
-      "From a goodbye to a possible farewell. **David Fincher**, 64, admitted on The Big Picture podcast: *\"I could see this being my last movie.\"* Not because he hated it, and not because it failed. *\"I have been directing since I was twenty,\"* he said. *\"I do not have as much patience as I once had.\"*",
-      "The film is Cliff Booth, with Brad Pitt — in IMAX now, and on Netflix on December 23. The host begged him to swear it would not be the last. Fincher smiled: *\"Okay. Okay.\"* No announcement. No retirement. Just a door, left open.",
-      "## Trejo Rebels the Only Way He Can",
-      "**Danny Trejo** has a different kind of trap. The 82-year-old tried to quit a film — Pawn Shop, from the Daily Wire — and the studio said no. *\"They'd sue the hell out of me,\"* he told TMZ on Saturday. So he rebelled the only way he could: *\"I just changed the lyrics a little.\"* His son had to explain Ben Shapiro to him first. The Daily Wire has not answered. Not yet.",
-      "## Hollywood Wakes Up Shaking",
-      "Saturday morning, Los Angeles shook — a **5.0 earthquake** off Manhattan Beach. Lizzo's plane touched down at the exact second it hit. *\"I am looking at a massive fire,\"* she posted — it was a refinery flare, controlled, not a disaster. Heidi Klum felt it twice, inside Disneyland: *\"Disneyland hits different with a five-point-oh,\"* she wrote. La Toya Jackson called it frightening and horrible. Hollywood woke up shaking. Then it woke up posting.",
-      "## Two Goodbyes",
-      "This week, we also said goodbye — twice. **Bronson Reed** — Jermaine Haley — was 38 years old. WWE confirmed his death on Friday, from medical complications, while he was healing from injuries taken at Crown Jewel: broken ribs, a torn kidney. He never made it back. Survivor Series opened with a ten-bell salute, and Michael Cole's words will stay with many: *\"His love for this industry was only surpassed by his love for his pregnant wife, Paige.\"* Triple H called him universally loved in that locker room. Kevin Owens asked the crowd to take care of each other. Rest well, big man.",
-      "And **Mike Love** of the Beach Boys has gone — 85, at home in Malibu, family around him. His final performance was in October, at the Ryman. Now Al Jardine is the last founding member standing.",
-      "Two goodbyes. One loud week. One silent feed. Because remember where we began: he wrote the statement, she has said nothing. Sometimes the loudest gossip of the week is the post that never comes.",
-      "## Watch the Full Stories on Gossip Box",
-      "Every statement in full, every quote in context — the split, Fincher, Trejo, the earthquake and both farewells — is in the full Gossip Box video on the Trailupbox YouTube channel."
-    ]
-  },
-  {
-    slug: "the-mosquito-bowl-netflix-true-story-weekend-streaming-guide",
-    title: "The Mosquito Bowl: Netflix's No. 1 Film That Critics Rated 38% and Audiences Rated 90%",
-    category: "News",
-    date: "2026-11-30",
-    excerpt:
-      "The Mosquito Bowl is Netflix's No.1 film in America — critics gave it 38%, audiences 90%. The true 1944 Guadalcanal story, plus Blade Runner 2099 and everything new this weekend.",
-    image: "assets/fresh_thumb_upload.jpg",
-    youtubeId: "-J3FGWhXP3w",
-    tags: ["The Mosquito Bowl", "Netflix", "Blade Runner 2099", "New This Weekend", "Streaming"],
-    faq: [
-      { q: "Is The Mosquito Bowl based on a true story?",
-        a: "Yes. It is based on the real football game played by 65 Marines on Guadalcanal on Christmas Eve 1944. More than a dozen of the players were later killed on Okinawa." },
-      { q: "Why do critics and audiences disagree on The Mosquito Bowl?",
-        a: "Critics scored it 38% while audiences scored it 90% — the widest split of the year. The film has nonetheless held America's top ten for three days and reached number one in Britain, Australia and across Europe." },
-      { q: "Where can I watch Blade Runner 2099?",
-        a: "All eight episodes of Blade Runner 2099 are on Prime Video, released in a single drop on Wednesday." },
-      { q: "What is leaving Netflix this week?",
-        a: "Alien, Aliens, Green Room, The Karate Kid (1984), Sleepless in Seattle, Teen Wolf and Hellboy all leave Netflix America on Monday — tonight is the last chance to watch them." },
-      { q: "Is The War of the Rohirrim a new release?",
-        a: "No. It is a 2024 film that Prime Video has newly added to its catalogue — an arrival, not a premiere." }
-    ],
-    body: [
-      "Critics gave it 38%. Audiences gave it 90%. One of those numbers is lying — or neither is. Netflix's number one film in America today is a war movie almost nobody saw coming: **The Mosquito Bowl**. And behind the split scores sits a true story that silences a room.",
-      "## The Game That Was Real",
-      "Christmas Eve, 1944. Guadalcanal. Sixty-five Marines. One football game. They called it the Mosquito Bowl.",
-      "Peter Berg turned it into a film, starring Nicholas Galitzine, Bill Skarsgård and Ray Nicholson. Here is the part that matters: more than a dozen of those players never came home. They died months later, on Okinawa. The game was real. The boys were real.",
-      "Critics wanted a different film. Audiences found this one. The result is the split of the year — 38% against 90% — and the audience is winning: the film has sat in America's top ten for three days and stands at number one in Britain, Australia and across Europe. Sometimes the audience is not wrong. It is just earlier.",
-      "## The Week's Biggest Series Drop Is Not on Netflix",
-      "**Blade Runner 2099** landed on Prime Video — all eight episodes, in one single drop, on Wednesday. No weekly wait, no drip-feed games. The whole season is ready for one long night, and if you binge one new world this week, this is the one demanding it.",
-      "Elsewhere on Netflix, **The Hunchback: Soul of Paris** — a French film of gothic Paris, ninety minutes long — debuted at number six in America and number one in Spain. And **The Hunting Wives** returned on Thursday with season two; season three is already renewed.",
-      "## Know Where Everything Lives",
-      "The weekend's drops are scattered across every service, so here is the honest map. Apple TV+ brings **Way of the Warrior Kid**, with Chris Pratt as a retired SEAL raising his nephew the hard way. Hulu counters with **Runner**, a courier thriller with Alan Ritchson and Owen Wilson built for one sitting, and also has **Couture**, with Angelina Jolie in Paris. Disney+ dropped **Dasher**, plus a Mickey's Home Alone special for the kids and new season three episodes of Percy Jackson. Max opened **The Magic Faraway Tree** on Friday.",
-      "Prime Video quietly added a giant, too: **The War of the Rohirrim**. Honesty matters here — it is a 2024 film, a catalogue arrival, not a new release.",
-      "One more number one before the warning: **The Trials of Karen Read** leads America's series chart, five straight days at the top. True crime owns December's door.",
-      "## Last Chance: What Leaves Netflix Tomorrow",
-      "Tomorrow, Netflix America deletes a piece of history. **Alien** and **Aliens** — the originals — are gone on Monday. So are **Green Room**, **The Karate Kid** from 1984, **Sleepless in Seattle**, **Teen Wolf** and **Hellboy**. Tonight is the last night for all of them. Not new releases — last chances. There is a difference.",
-      "So your weekend is fully loaded: a war film the critics failed, a Blade Runner binge, and one final night with the classics. Choose fast. Monday is coming.",
-      "## Watch the Full Weekend Wrap on Fresh Box",
-      "Every drop, every platform and every last-chance title is covered in the full Fresh Box video on the Trailupbox YouTube channel — including why the critics and the audience saw two completely different films in The Mosquito Bowl."
-    ]
-  },
-  {
-    slug: "hexed-vs-focker-in-law-critics-audiences-money-verdict",
-    title: "Hexed vs Focker-in-Law: Three Judges, Three Different Winners",
-    category: "Review",
-    date: "2026-11-30",
-    excerpt:
-      "Hexed won the critics (68%), audiences passed both films, and the money picked Focker-in-Law. The strangest verdict of the year — every score, grade and dollar compared.",
-    image: "assets/verdict_thumb_upload.jpg",
-    youtubeId: "w98SJvOJCSA",
-    tags: ["Hexed", "Focker-in-Law", "Rotten Tomatoes", "CinemaScore", "Reviews"],
-    faq: [
-      { q: "What is Hexed's Rotten Tomatoes score?",
-        a: "Hexed stands at 66–68% with critics and 87% with audiences, with a CinemaScore of A−. Children under twelve gave it 96% top marks." },
-      { q: "What is Focker-in-Law's Rotten Tomatoes score?",
-        a: "Critics gave Focker-in-Law 27–31%, but audiences scored it 86–87%, with a B+ CinemaScore and 64% definite recommends." },
-      { q: "Which film made more money, Hexed or Focker-in-Law?",
-        a: "Focker-in-Law. After five days the comedy stood near $40 million against the cartoon's roughly $33 million — and it cost $90 million to make, against Hexed's $200 million-plus." },
-      { q: "Which film is the real winner?",
-        a: "Each won a different courtroom: Hexed won the critics, the audience passed both, and Focker-in-Law won the money. The Hunger Games, by contrast, won all three at once — 68% critics, 95% audiences, A−." },
-      { q: "When did Hexed and Focker-in-Law open?",
-        a: "Both films opened on the same day — Wednesday, November 25, 2026." }
-    ],
-    body: [
-      "Two films opened on the same Wednesday. Three judges judged them — and three different winners came out. The critics picked one. The audience picked the other. And the money picked a third answer entirely. This is the strangest verdict of the year.",
-      "## Meet the Contestants",
-      "**Hexed** is Disney's new animated original, with over two hundred million dollars behind it. **Focker-in-Law** is the fourth Meet the Parents film — ninety million dollars, arriving sixteen years after the last one. Same Wednesday, same weekend, utterly different weapons. Judge number one: the critics.",
-      "## Judge One: The Critics Deliver a Knockout",
-      "The critics were not subtle. Hexed stands between **66% and 68%** — warm, respectful, a pass with honours. Focker-in-Law? Between **27% and 31%** — a critical demolition, rotten to the core.",
-      "By the review pages, this fight is already over: 68 against 30, a knockout. But the critics do not buy tickets.",
-      "## Judge Two: The Audience Passes Them Both",
-      "Hexed scores **87% with audiences**. Families adore it — children under twelve gave it **96% top marks** — and its CinemaScore is a proud **A−**.",
-      "And Focker-in-Law? **86–87% with audiences**, a **B+** CinemaScore, and 64% definite recommends. The audience looked at the critics' knockout and passed both films anyway. Nostalgia is a drug, and Ariana Grande's fans are an army. So the audience calls it a draw — which leaves judge number three.",
-      "## Judge Three: The Money Has Already Spoken",
-      "The money's ledger is brutal. The cartoon the critics loved trails at the bank; the comedy they buried leads it — roughly **$40 million plays $33 million**. And now the knife: Hexed needs to climb out of a **two-hundred-million-dollar hole**. Focker-in-Law is already nearing safety at ninety.",
-      "A 68% film can still lose the year. A 30% film can still win it.",
-      "## For the Record Books: A Real Verdict",
-      "One more reception puts it all in perspective. **The Hunger Games: Sunrise on the Reaping** took **68% from the critics**, **95% from audiences**, an **A−** CinemaScore and **92% positive** scores. Three judges, one winner, no argument. That is what a real verdict looks like.",
-      "Hexed and Focker-in-Law each won a courtroom. But only one of them is paying its bills. The critics judge the film. The audience judges the night. The money judges everything else.",
-      "## Watch the Full Verdict on Verdict Box",
-      "Every score, every grade and the budget math that decides the real loser — watch the full Verdict Box breakdown on the Trailupbox YouTube channel and see which film actually won the weekend."
+      "Some of the most loved films ever made were declared dead on arrival. They opened soft, the headlines called them bombs, the studios wrote them off — and then, slowly, audiences found them anyway. In our latest video, embedded above, we count down **10 movies that bombed at the box office but are actually masterpieces**.",
+      "## What the Video Counts Down",
+      "For each of the ten films, the video digs into the same two questions: **why did it fail in theatres** — the marketing, the release timing, the expectations it was crushed under — and **why is it now considered a masterpiece**, the scenes, performances and ideas that outlived the flop. A few of these will not surprise you. At least two of them will start an argument.",
+      "## Why Great Films Bomb",
+      "The pattern repeats across the list: a film can be too strange for its marketing, too slow for its opening weekend, or simply ten years early for its audience. The box office only ever measures the first few days. The video shows how the verdict changes when a film gets the one thing theatres never gave it — time.",
+      "Watch the full countdown in the video above, or [watch it on Rumble](https://rumble.com/v7iltpq-top-10-movies-that-bombed-at-the-box-office-but-are-actually-masterpieces-b.html). Which bomb do you defend the hardest? Tell us in the comments."
     ]
   },
   {
@@ -1184,60 +852,6 @@ const ARTICLES = [
    ------------------------------------------------------------ */
 const VIDEOS = [
   {
-    title: "7 Christmas Movies Almost Nobody Has Seen (But Everyone Should) | Binge Box",
-    series: "Binge Box",
-    id: "BDksj5wX7zI",
-    url: "https://youtu.be/BDksj5wX7zI"
-  },
-  {
-    title: "Valak: The Real Demon Behind The Nun — Hollywood Changed Almost Everything | Myth Box",
-    series: "Myth Box",
-    id: "rItlYkzRC8c",
-    url: "https://youtu.be/rItlYkzRC8c"
-  },
-  {
-    title: "The Last of Us Season 3 — Filming Has STOPPED, the Creator Left, Is This the End?",
-    series: "Demand Box",
-    id: "xEr4XiLXUPc",
-    url: "https://youtu.be/xEr4XiLXUPc"
-  },
-  {
-    title: "What If Steve Rogers Keeps Mjolnir in Avengers: Doomsday?",
-    series: "What If Box",
-    id: "DBtB589AYOM",
-    url: "https://youtu.be/DBtB589AYOM"
-  },
-  {
-    title: "Hunger Games Box Office CONFIRMED — Small Comedy Beats Disney's Giant Cartoon | Blockbuster Box",
-    series: "Blockbuster Box",
-    id: "c8XNSAZcfJI",
-    url: "https://youtu.be/c8XNSAZcfJI"
-  },
-  {
-    title: "100 Days Finale Tonight — 140 Minutes, a 9.5% Dip & the Controversy | Seoul Box",
-    series: "Seoul Box",
-    id: "PIAzjLvnfy8",
-    url: "https://youtu.be/PIAzjLvnfy8"
-  },
-  {
-    title: "Nicole Scherzinger's Engagement Is OFF — His Own Words & Fincher's 'Last Movie' | Gossip Box",
-    series: "Gossip Box",
-    id: "Q8DL_ylmJdo",
-    url: "https://youtu.be/Q8DL_ylmJdo"
-  },
-  {
-    title: "Netflix's No.1 Is a War Film Critics Hate (38%) and Audiences Love (90%) | Fresh Box",
-    series: "Fresh Box",
-    id: "-J3FGWhXP3w",
-    url: "https://youtu.be/-J3FGWhXP3w"
-  },
-  {
-    title: "Hexed 68% vs Focker-in-Law 30% — Critics, Audiences & Money All Picked Differently | Verdict Box",
-    series: "Verdict Box",
-    id: "w98SJvOJCSA",
-    url: "https://youtu.be/w98SJvOJCSA"
-  },
-  {
     title: "Everything Coming to Netflix in November 2026 (11 Big Dates) — Mario, Black Doves & More",
     series: "K-Drama & Netflix",
     id: "-JossLBvztQ",
@@ -1492,4 +1106,3 @@ const RELEASE_DATES = [
   { title: "The Witcher — Season 5 (Final Season)", platform: "Netflix", window: "2027", status: "Expected" },
   { title: "Severance — Season 3", platform: "Apple TV+", window: "Late 2027 (expected)", status: "In Production" }
 ];
-
