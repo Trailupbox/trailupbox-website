@@ -59,7 +59,7 @@ const ARTICLES = [
     excerpt:
       "No Skywalkers, no nostalgia bait — and still the biggest Star Wars trailer launch in nine years. Our video breaks down the 126 million views and what the record really means.",
     image: "https://i.ytimg.com/vi/kb5bEzh-RF8/hqdefault.jpg",
-    voeId: "pjcqv9ugtxjy",
+    youtubeId: "kb5bEzh-RF8",
     downloadUrl: "https://trailupbox-go.movieregisterenglish.workers.dev/starfighter",
     downloadUrl2: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
     tags: ["Star Wars", "Starfighter", "Ryan Gosling", "Trailer Record", "VOE"],
@@ -85,7 +85,7 @@ const ARTICLES = [
     excerpt:
       "The Defender of the Universe is back — five robot lions, Henry Cavill up front, and a release plan that skips theatres entirely. Our video breaks down the trailer and the May 5, 2027 date.",
     image: "https://i.ytimg.com/vi/MfOF5RM2QXY/hqdefault.jpg",
-    embedUrl: "https://morencius.com/embed/egempn0ikevp",
+    youtubeId: "MfOF5RM2QXY",
     downloadUrl: "https://trailupbox-go.movieregisterenglish.workers.dev/voltron",
     downloadUrl2: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
     tags: ["Voltron", "Henry Cavill", "Trailer", "Streaming", "EarnVids"],
