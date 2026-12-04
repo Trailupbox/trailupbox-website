@@ -694,11 +694,29 @@
         esc(a.rumbleId) + '/" title="' + esc(a.title) + '" loading="lazy" ' +
         'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
         'allowfullscreen></iframe></div>'
+      : a.voeId
+      ? '<div class="video-embed"><iframe src="https://voe.sx/e/' +
+        esc(a.voeId) + '" title="' + esc(a.title) + '" loading="lazy" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'allowfullscreen></iframe></div>'
+      : a.embedUrl
+      ? '<div class="video-embed"><iframe src="' + esc(a.embedUrl) +
+        '" title="' + esc(a.title) + '" loading="lazy" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'allowfullscreen></iframe></div>'
       : "";
 
-    var downloadBtn = a.downloadUrl
-      ? '<p class="download-row"><a class="btn btn-accent" href="' + esc(a.downloadUrl) +
-        '" target="_blank" rel="noopener">&#11015; Download</a></p>'
+    var downloadBtn = (a.downloadUrl || a.downloadUrl2)
+      ? '<p class="download-row">' +
+        (a.downloadUrl
+          ? '<a class="btn btn-accent" href="' + esc(a.downloadUrl) +
+            '" target="_blank" rel="noopener">&#11015; Download</a>'
+          : "") +
+        (a.downloadUrl2
+          ? '<a class="btn btn-accent" href="' + esc(a.downloadUrl2) +
+            '" target="_blank" rel="noopener">&#11015; Download</a>'
+          : "") +
+        '</p>'
       : "";
 
     var tags = (a.tags || []).map(function (t) {
@@ -934,3 +952,4 @@
     }
   });
 })();
+

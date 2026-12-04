@@ -26,6 +26,110 @@
 
 const ARTICLES = [
   {
+    slug: "michael-caine-tribute-oscar-five-decades",
+    title: "Michael Caine Is Gone at 93 — The Cockney Kid Who Got Oscar Nominations in Five Different Decades",
+    category: "Celebrity News",
+    date: "2026-12-04",
+    excerpt:
+      "A working-class London kid who was told he would never make it — and then collected Oscar nominations in five different decades. Our tribute video looks back at the career that refused to end.",
+    image: "https://i.ytimg.com/vi/zjTexrRb_IE/hqdefault.jpg",
+    voeId: "eugisztab8vr",
+    downloadUrl: "https://trailupbox-go.movieregisterenglish.workers.dev/caine",
+    downloadUrl2: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
+    tags: ["Michael Caine", "Tribute", "Oscars", "Classic Cinema", "VOE"],
+    faq: [
+      { q: "In how many decades was Michael Caine nominated for an Oscar?",
+        a: "Five — his nominations stretch from the 1960s to the 2000s, a span almost unmatched in film history. Our tribute video above walks through each era of that run." },
+      { q: "Where can I watch the Michael Caine tribute video?",
+        a: "Right here — the full video is embedded at the top of this article. You can also watch it on the Trailupbox YouTube channel." }
+    ],
+    body: [
+      "Some actors have a great decade. **Michael Caine** had five of them. In our tribute video, embedded above, we look back at the Cockney kid from South London who walked into British cinema in the 1960s and simply never left — collecting **Oscar nominations in five different decades**, a record almost no actor in history can match.",
+      "## Five Decades, One Standard",
+      "The video walks through the run decade by decade: the breakthrough years that made him a star, the lean years where the roles got stranger and the performances stayed sharp, and the late-career second life that introduced him to a completely new generation. The through-line is not luck — it is the standard he held when nobody was watching.",
+      "## Why He Still Matters",
+      "Plenty of stars burn bright and vanish. Caine's career is the opposite story: longevity built on craft, timing and a refusal to phone it in. Watch the full tribute in the video above — and tell us in the comments which Caine performance you would defend as his greatest."
+    ]
+  },
+  {
+    slug: "star-wars-starfighter-126-million-views-record",
+    title: "Star Wars: Starfighter Just Broke a 9-Year Record — 126 Million Views, and No Skywalkers in Sight",
+    category: "News",
+    date: "2026-12-04",
+    excerpt:
+      "No Skywalkers, no nostalgia bait — and still the biggest Star Wars trailer launch in nine years. Our video breaks down the 126 million views and what the record really means.",
+    image: "https://i.ytimg.com/vi/kb5bEzh-RF8/hqdefault.jpg",
+    voeId: "pjcqv9ugtxjy",
+    downloadUrl: "https://trailupbox-go.movieregisterenglish.workers.dev/starfighter",
+    downloadUrl2: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
+    tags: ["Star Wars", "Starfighter", "Ryan Gosling", "Trailer Record", "VOE"],
+    faq: [
+      { q: "What record did Star Wars: Starfighter break?",
+        a: "Its first footage racked up 126 million views, the biggest Star Wars trailer launch in nine years — despite featuring no Skywalker characters. Our video above breaks down the comparison." },
+      { q: "Where can I watch the Starfighter breakdown video?",
+        a: "Right here — the full video is embedded at the top of this article. You can also watch it on the Trailupbox YouTube channel." }
+    ],
+    body: [
+      "A Star Wars film with **no Skywalkers in sight** just did what the saga films could not: **126 million views** and a **9-year record** for the franchise's trailer launches. In our video, embedded above, we break down the numbers and why this launch landed so differently.",
+      "## The Record, In Context",
+      "The video puts the 126 million figure next to the launches it beat — including films that leaned hard on legacy characters — and asks the obvious question: how did the one Star Wars movie selling something entirely new outrun all of them? Part of the answer is curiosity. Part of it is who is standing in the frame.",
+      "## A New Corner of the Galaxy",
+      "With a standalone story and a fresh lead, Starfighter is the franchise's cleanest test in years of whether Star Wars can still open huge without the Skywalker name. Watch the full breakdown in the video above — and tell us in the comments: is this the direction you want the saga to take?"
+    ]
+  },
+  {
+    slug: "voltron-trailer-henry-cavill-may-2027",
+    title: "Voltron Trailer Is OUT — Henry Cavill, 5 Robot Lions, and It's Skipping Theatres for May 5, 2027",
+    category: "News",
+    date: "2026-12-04",
+    excerpt:
+      "The Defender of the Universe is back — five robot lions, Henry Cavill up front, and a release plan that skips theatres entirely. Our video breaks down the trailer and the May 5, 2027 date.",
+    image: "https://i.ytimg.com/vi/MfOF5RM2QXY/hqdefault.jpg",
+    embedUrl: "https://morencius.com/embed/egempn0ikevp",
+    downloadUrl: "https://trailupbox-go.movieregisterenglish.workers.dev/voltron",
+    downloadUrl2: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
+    tags: ["Voltron", "Henry Cavill", "Trailer", "Streaming", "EarnVids"],
+    faq: [
+      { q: "When does the Voltron movie release?",
+        a: "May 5, 2027 — and it is skipping theatres, going straight to streaming. Our video above breaks down the trailer and the release plan." },
+      { q: "Who stars in the Voltron movie?",
+        a: "Henry Cavill leads the cast. The trailer shows the five robot lions and the team behind them — watch the full breakdown in the video embedded above." }
+    ],
+    body: [
+      "The trailer is finally out: **Voltron** is coming back in live action, with **Henry Cavill** leading the team and all **five robot lions** accounted for. In our video, embedded above, we break down the footage shot by shot — and the release plan that is skipping theatres completely.",
+      "## Straight to Streaming on May 5, 2027",
+      "The date is set: **May 5, 2027**, and there is no cinema run in front of it. The video looks at why a property this big is going straight to streaming, what that says about where event movies live now, and what the trailer shows of the lions combining for the first time.",
+      "## The Cavill Factor",
+      "Cavill has spent years as fandom's favourite casting answer for almost everything — this time it actually happened. Watch the full trailer breakdown in the video above, and tell us in the comments: does this Voltron look like the one you grew up with?"
+    ]
+  },
+  {
+    slug: "pattinson-denzel-bank-heist-the-take",
+    title: "Pattinson's First Film Since Becoming Bond — And He's Robbing a Bank With Denzel Washington",
+    category: "News",
+    date: "2026-12-04",
+    excerpt:
+      "Robert Pattinson and Denzel Washington in the same frame — planning a bank robbery. Our video breaks down the heist film everyone is about to be talking about, and the Bond-sized shadow hanging over it.",
+    image: "https://i.ytimg.com/vi/b1BeoVBsybE/hqdefault.jpg",
+    embedUrl: "https://morencius.com/embed/cowa04zf32xj",
+    downloadUrl: "https://trailupbox-go.movieregisterenglish.workers.dev/thetake",
+    downloadUrl2: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
+    tags: ["Robert Pattinson", "Denzel Washington", "Heist", "Netflix", "EarnVids"],
+    faq: [
+      { q: "Which film brings Robert Pattinson and Denzel Washington together?",
+        a: "A bank-heist film — Pattinson's first film of the Bond era, with Denzel Washington alongside him. Our video above breaks down what is known about it." },
+      { q: "Where can I watch the breakdown video?",
+        a: "Right here — the full video is embedded at the top of this article. You can also watch it on the Trailupbox YouTube channel." }
+    ],
+    body: [
+      "Two of the most magnetic actors alive, one bank, and a plan: **Robert Pattinson** and **Denzel Washington** are teaming up for a heist film — and in our video, embedded above, we break down everything known about it so far.",
+      "## The Team-Up Nobody Predicted",
+      "The video looks at how this pairing came together, what kind of heist story it is shaping up to be, and why Pattinson taking this role — right as the Bond conversation around him peaks — makes the timing so interesting. A bank robbery film lives or dies on its two leads; this one starts with a surplus.",
+      "## Why This One Matters",
+      "Heist films are due a comeback, and they rarely arrive with this much acting firepower attached. Watch the full breakdown in the video above — and tell us in the comments: Pattinson or Denzel, who steals the film?"
+    ]
+  },
+  {
     slug: "crash-2-beats-season-1-finale",
     title: "Crash 2 Beats Season 1 — And a Finale Nobody Expected",
     category: "News",
@@ -1108,3 +1212,4 @@ const RELEASE_DATES = [
   { title: "The Witcher — Season 5 (Final Season)", platform: "Netflix", window: "2027", status: "Expected" },
   { title: "Severance — Season 3", platform: "Apple TV+", window: "Late 2027 (expected)", status: "In Production" }
 ];
+
