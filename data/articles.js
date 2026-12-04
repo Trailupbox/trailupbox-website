@@ -26,6 +26,32 @@
 
 const ARTICLES = [
   {
+    slug: "emily-in-paris-season-5-final-trailer",
+    title: "Emily in Paris Season 5 Final Trailer — And Emily Quits Her Job",
+    category: "News",
+    date: "2026-12-05",
+    excerpt:
+      "The final trailer for Emily in Paris Season 5 is here — and Emily is walking away from the job that defined her. Our video breaks down the trailer, the Rome chapter, and what this goodbye really means.",
+    image: "https://i.ytimg.com/vi/shCyysoIctE/hqdefault.jpg",
+    youtubeId: "shCyysoIctE",
+    downloadUrl: "https://trailupbox-go.movieregisterenglish.workers.dev/emily",
+    downloadUrl2: "https://auctionr.org/4/ba0fb3f277eac97cb227d53df1797208",
+    tags: ["Emily in Paris", "Season 5", "Final Trailer", "Netflix", "Lily Collins"],
+    faq: [
+      { q: "What happens in the Emily in Paris Season 5 final trailer?",
+        a: "The trailer shows Emily quitting her job — the boldest move she has made in five seasons — as her story splits between Paris and Rome. Our video above breaks down the trailer moment by moment." },
+      { q: "Where can I watch the Season 5 trailer breakdown?",
+        a: "Right here — the full video is embedded at the top of this article. You can also watch it on the Trailupbox YouTube channel." }
+    ],
+    body: [
+      "Five seasons in, **Emily in Paris** is done playing safe. The **final trailer for Season 5** has dropped — and its biggest moment is not a romance or a runway, it is Emily **quitting her job**. In our video, embedded above, we break down the trailer and what this decision sets in motion.",
+      "## Paris, Rome — And A Resignation",
+      "The trailer leans hard into the show's new geography: Emily's life is now split between **Paris and Rome**, and the two cities are pulling her in opposite directions — work, love and loyalty included. The video walks through the key shots, including what the Rome chapter means for Marcello, and why quitting Agence Grateau might be the first truly honest choice Emily has made.",
+      "## The End Of An Era?",
+      "Every long-running show reaches the season where the heroine stops asking for permission. Season 5 looks like that season. Watch the full trailer breakdown in the video above — and tell us in the comments: is Emily right to walk away, or is this her biggest mistake yet?"
+    ]
+  },
+  {
     slug: "michael-caine-tribute-oscar-five-decades",
     title: "Michael Caine Is Gone at 93 — The Cockney Kid Who Got Oscar Nominations in Five Different Decades",
     category: "Celebrity News",
