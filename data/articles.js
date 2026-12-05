@@ -26,6 +26,20 @@
 
 const ARTICLES = [
   {
+    slug: "embed-ad-test-signal-part-2",
+    title: "Embed Ad Test",
+    category: "News",
+    date: "2026-12-05",
+    excerpt: "Temporary test article — YouTube embed ad check.",
+    image: "https://i.ytimg.com/vi/o4w5ojhd2-s/hqdefault.jpg",
+    youtubeId: "o4w5ojhd2-s",
+    tags: ["test"],
+    faq: [],
+    body: [
+      "Test embed only."
+    ]
+  },
+  {
     slug: "emily-in-paris-season-5-final-trailer",
     title: "Emily in Paris Season 5 Final Trailer — And Emily Quits Her Job",
     category: "News",
@@ -1238,4 +1252,5 @@ const RELEASE_DATES = [
   { title: "The Witcher — Season 5 (Final Season)", platform: "Netflix", window: "2027", status: "Expected" },
   { title: "Severance — Season 3", platform: "Apple TV+", window: "Late 2027 (expected)", status: "In Production" }
 ];
+
 
